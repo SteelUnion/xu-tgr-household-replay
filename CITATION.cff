@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software and its version if you use the synthetic replay example."
+type: software
+title: "Xu-TGR household offline replay and measurement example"
+authors:
+  - family-names: "Xu"
+    given-names: "Yuanfu"
+version: "1.0.0"
+license: MIT

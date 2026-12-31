@@ -1,0 +1,12 @@
+{
+  "sim_J_per_point":60, "water_ml":2400, "rinse_ml":400, "dish_ml":300, "flow_ml_s":100,
+  "jaw_m":0.010, "drag_per_N":0.003, "min_grip_N":3, "wear_onset_N":12,
+  "wear_span_N":8, "wear_path_m":0.30, "fold_m":[0.16,0.20], "fold_tol_m":0.012, "fold_speed_m_s":0.005,
+  "wipe_span_m":0.18, "max_travel_m":0.34, "pickup_per_Nm":1.32, "return_per_Nm":0.2,
+  "rinse_per_Nm":1.9, "rinse_cutoff":0.01, "limit":0.18, "hand_limit":0.01,
+  "family_meal_s":60, "inspect_after_s":100, "cloth_hint_s":28,
+  "outer_limit":{"普通":14,"耐煮":23}, "outer_loss_per_step":0.13, "outer_max":0.25,
+  "presets":{"炖锅":{"capacity":1.0,"level":0.7,"foam_rate":0.04,"guard":false},
+             "保护锅":{"capacity":1.0,"level":0.7,"foam_rate":0.04,"guard":true},
+             "炒锅":{"scorch_rate":0.12,"limit":1.0}}
+}

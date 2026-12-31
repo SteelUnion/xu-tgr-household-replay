@@ -1,0 +1,9 @@
+{
+  "hz": 15, "lag_ticks": 15, "position_resolution_mm": 0.1, "speed_resolution_mm_s": 0.1,
+  "arm_m": 0.35, "payload_kg": 0.2, "arm_inertia_kg_m2": 0.0355,
+  "lever_m": 0.025, "viscous_Nm_s": 0.06, "force_N_per_A": 2.0,
+  "coupling_bounds": [0.96, 1.04], "groups_per_motor": 4,
+  "ohm_per_group": 4, "driver_W_per_enabled_group": 0.25,
+  "max_mV": 6000, "max_ticks_segment": 60, "max_segments": 12,
+  "target_arc_mm": 180, "position_tol_mm": 1, "speed_tol_mm_s": 0.6
+}

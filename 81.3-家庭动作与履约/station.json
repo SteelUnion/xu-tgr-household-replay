@@ -1,0 +1,10 @@
+{
+ "grip":{"span_mm":100, "mu":0.4,"accel":0.5,"limit_N":28,"centre_mm":[106,142,178],"bag":[4,3],"box":[3,2],"supports_mm":[60,220],"cell_mm":100,"back_lever_mm":150},
+ "wash":{"limit":0.08,"decay":1.1,"width_mm":165,"max_N":12,"cartridge_ml":1200,"flow_ml_s":100},
+ "mount":{"datum_mm":[112,132,152],"tol":1.5},
+ "bend":{"radius_mm":[46,50,54],"eta":[0.75,0.8],"half_mm":35,"gap_mm":0.5,"min_arc_mm":34,"edge":20},
+ "link":{"depth":100,"tol":5,"offset":[-7,8],"yaw":[-2,2]},
+ "valve":{"lever_mm":90,"angle":90,"slack":3,"torque_Nm":0.58},
+ "force":[4,12],"stop_mm_s":5,
+ "home":{"receiver":"P1","relief":"P2","handoff_s":6000}
+}
